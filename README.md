@@ -78,7 +78,7 @@ tax-loss-harvesting/
 ![Desktop View (Dark)](./public/screenshot-desktop-dark.png)
 
 ### Mobile View (Light Theme)
-![Mobile View (Light)](./public/screenshot-mobile-light.png)
+![Mobile View (Light)](./public/screenshot-mobile-light.jpeg)
 
 ### Mobile View (Dark Theme)
-![Mobile View (Dark)](./public/screenshot-mobile-dark.png)
+![Mobile View (Dark)](./public/screenshot-mobile-dark.jpeg)
